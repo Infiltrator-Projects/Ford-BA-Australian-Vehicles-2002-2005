@@ -1,0 +1,1643 @@
+{
+  "id": "900002002",
+  "repo": "Ford-BA-Australian-Vehicles-2002-2005",
+  "pack": "Ford-BA-Australian-Vehicles-2002-2005",
+  "series": 2002,
+  "brand": "Ford",
+  "mark": "BA",
+  "title": "Ford BA & FPV   /   Australia 2002–05",
+  "note": "Ford BA & FPV   /   Australia 2002–05 covers 32 configurations with in-game availability spanning 2002–2005. Individual variants retain their own years, power, speed, weight and capacity.",
+  "description": "Ford BA & FPV   /   Australia 2002–05 covers 32 configurations with in-game availability spanning 2002–2005. Individual variants retain their own years, power, speed, weight and capacity.",
+  "tags": [
+    "2"
+  ],
+  "gears": 4,
+  "rpm": 24,
+  "cylinders": 6,
+  "vehicles": {
+    "ba_01": {
+      "name": "Ford Falcon BA XT",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.58900 0.66400 2.44200",
+        "$LIGHT_FORWARD -0.58900 0.66400 2.44200",
+        "$LIGHT_BLINKER 0.74404 0.68300 2.41300",
+        "$LIGHT_BLINKER -0.74404 0.68300 2.41300",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.43300",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.43300",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.42300",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.42300",
+        "$NAME_STR \"Ford Falcon BA XT\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 200",
+        "$MOVEMENT_POWER_KW 182",
+        "$MOVEMENT_EMPTY_WEIGHT 1.694",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2002 2004",
+        "$COUNTRY_STR \"Australia\"",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 1,
+      "speed": 200,
+      "siren": false,
+      "paint": [
+        0
+      ],
+      "gears": [
+        29.937,
+        77.378,
+        134.854,
+        200
+      ],
+      "source": {
+        "main": "ab20f523e62f5a6db987aa08",
+        "lod1": "b0a14216f4c8ff61ee2dd83c"
+      }
+    },
+    "ba_02": {
+      "name": "Ford Falcon BA XT E-Gas",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.58900 0.66400 2.44200",
+        "$LIGHT_FORWARD -0.58900 0.66400 2.44200",
+        "$LIGHT_BLINKER 0.74404 0.68300 2.41300",
+        "$LIGHT_BLINKER -0.74404 0.68300 2.41300",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.43300",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.43300",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.42300",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.42300",
+        "$NAME_STR \"Ford Falcon BA XT E-Gas\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 180",
+        "$MOVEMENT_POWER_KW 156",
+        "$MOVEMENT_EMPTY_WEIGHT 1.770",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2002 2004",
+        "$COUNTRY_STR \"Australia\"",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 1,
+      "speed": 180,
+      "siren": false,
+      "paint": [
+        1
+      ],
+      "gears": [
+        26.943,
+        69.64,
+        121.369,
+        180
+      ],
+      "source": {
+        "main": "ab20f523e62f5a6db987aa08",
+        "lod1": "b0a14216f4c8ff61ee2dd83c"
+      }
+    },
+    "ba_03": {
+      "name": "Ford Falcon BA XT V8",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.58900 0.66400 2.44200",
+        "$LIGHT_FORWARD -0.58900 0.66400 2.44200",
+        "$LIGHT_BLINKER 0.74404 0.68300 2.41300",
+        "$LIGHT_BLINKER -0.74404 0.68300 2.41300",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.43300",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.43300",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.42300",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.42300",
+        "$NAME_STR \"Ford Falcon BA XT V8\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 210",
+        "$MOVEMENT_POWER_KW 220",
+        "$MOVEMENT_EMPTY_WEIGHT 1.745",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2002 2004",
+        "$COUNTRY_STR \"Australia\"",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 1,
+      "speed": 210,
+      "siren": false,
+      "paint": [
+        2
+      ],
+      "gears": [
+        31.434,
+        81.247,
+        141.597,
+        210
+      ],
+      "source": {
+        "main": "b2644ae5fce7537cf94861b0",
+        "lod1": "b0a14216f4c8ff61ee2dd83c"
+      }
+    },
+    "ba_04": {
+      "name": "Ford Falcon BA Futura",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.58900 0.66400 2.44200",
+        "$LIGHT_FORWARD -0.58900 0.66400 2.44200",
+        "$LIGHT_BLINKER 0.74404 0.68300 2.41300",
+        "$LIGHT_BLINKER -0.74404 0.68300 2.41300",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.43300",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.43300",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.42300",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.42300",
+        "$NAME_STR \"Ford Falcon BA Futura\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 200",
+        "$MOVEMENT_POWER_KW 182",
+        "$MOVEMENT_EMPTY_WEIGHT 1.688",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2002 2004",
+        "$COUNTRY_STR \"Australia\"",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 1,
+      "speed": 200,
+      "siren": false,
+      "paint": [
+        3
+      ],
+      "gears": [
+        29.937,
+        77.378,
+        134.854,
+        200
+      ],
+      "source": {
+        "main": "ad8a7ada6c13f2ca3a7440f8",
+        "lod1": "b0a14216f4c8ff61ee2dd83c"
+      }
+    },
+    "ba_05": {
+      "name": "Ford BA Fairmont",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.58900 0.66400 2.44200",
+        "$LIGHT_FORWARD -0.58900 0.66400 2.44200",
+        "$LIGHT_BLINKER 0.74404 0.68300 2.41300",
+        "$LIGHT_BLINKER -0.74404 0.68300 2.41300",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.43300",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.43300",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.42300",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.42300",
+        "$NAME_STR \"Ford BA Fairmont\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 200",
+        "$MOVEMENT_POWER_KW 182",
+        "$MOVEMENT_EMPTY_WEIGHT 1.700",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2002 2004",
+        "$COUNTRY_STR \"Australia\"",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 1,
+      "speed": 200,
+      "siren": false,
+      "paint": [
+        4
+      ],
+      "gears": [
+        29.937,
+        77.378,
+        134.854,
+        200
+      ],
+      "source": {
+        "main": "1a2fbc9326681930563031de",
+        "lod1": "608b63f152e8e9d7bacb34d9"
+      }
+    },
+    "ba_06": {
+      "name": "Ford BA Fairmont Ghia",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.58900 0.66400 2.44200",
+        "$LIGHT_FORWARD -0.58900 0.66400 2.44200",
+        "$LIGHT_BLINKER 0.74404 0.68300 2.41300",
+        "$LIGHT_BLINKER -0.74404 0.68300 2.41300",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.43300",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.43300",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.42300",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.42300",
+        "$NAME_STR \"Ford BA Fairmont Ghia\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 200",
+        "$MOVEMENT_POWER_KW 182",
+        "$MOVEMENT_EMPTY_WEIGHT 1.727",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2002 2004",
+        "$COUNTRY_STR \"Australia\"",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 1,
+      "speed": 200,
+      "siren": false,
+      "paint": [
+        5
+      ],
+      "gears": [
+        29.937,
+        77.378,
+        134.854,
+        200
+      ],
+      "source": {
+        "main": "1a2fbc9326681930563031de",
+        "lod1": "608b63f152e8e9d7bacb34d9"
+      }
+    },
+    "ba_07": {
+      "name": "Ford BA Fairmont Ghia V8",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.58900 0.66400 2.44200",
+        "$LIGHT_FORWARD -0.58900 0.66400 2.44200",
+        "$LIGHT_BLINKER 0.74404 0.68300 2.41300",
+        "$LIGHT_BLINKER -0.74404 0.68300 2.41300",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.43300",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.43300",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.42300",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.42300",
+        "$NAME_STR \"Ford BA Fairmont Ghia V8\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 210",
+        "$MOVEMENT_POWER_KW 220",
+        "$MOVEMENT_EMPTY_WEIGHT 1.840",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2002 2004",
+        "$COUNTRY_STR \"Australia\"",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 1,
+      "speed": 210,
+      "siren": false,
+      "paint": [
+        6
+      ],
+      "gears": [
+        31.434,
+        81.247,
+        141.597,
+        210
+      ],
+      "source": {
+        "main": "1a2fbc9326681930563031de",
+        "lod1": "608b63f152e8e9d7bacb34d9"
+      }
+    },
+    "ba_08": {
+      "name": "Ford Falcon BA XR6",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.58900 0.66400 2.45600",
+        "$LIGHT_FORWARD -0.58900 0.66400 2.45600",
+        "$LIGHT_BLINKER 0.74404 0.68300 2.42700",
+        "$LIGHT_BLINKER -0.74404 0.68300 2.42700",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.44700",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.44700",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.43700",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.43700",
+        "$NAME_STR \"Ford Falcon BA XR6\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 200",
+        "$MOVEMENT_POWER_KW 182",
+        "$MOVEMENT_EMPTY_WEIGHT 1.688",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2002 2004",
+        "$COUNTRY_STR \"Australia\"",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 1,
+      "speed": 200,
+      "siren": false,
+      "paint": [
+        7
+      ],
+      "gears": [
+        29.937,
+        77.378,
+        134.854,
+        200
+      ],
+      "source": {
+        "main": "1a7dbd77e59446cbb7a7d5cb",
+        "lod1": "3997bbbb109043ca3680c1a8"
+      }
+    },
+    "ba_09": {
+      "name": "Ford Falcon BA XR6 Turbo",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.58900 0.66400 2.45600",
+        "$LIGHT_FORWARD -0.58900 0.66400 2.45600",
+        "$LIGHT_BLINKER 0.74404 0.68300 2.42700",
+        "$LIGHT_BLINKER -0.74404 0.68300 2.42700",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.44700",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.44700",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.43700",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.43700",
+        "$NAME_STR \"Ford Falcon BA XR6 Turbo\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 230",
+        "$MOVEMENT_POWER_KW 240",
+        "$MOVEMENT_EMPTY_WEIGHT 1.751",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2002 2004",
+        "$COUNTRY_STR \"Australia\"",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 1,
+      "speed": 230,
+      "siren": false,
+      "paint": [
+        8
+      ],
+      "gears": [
+        34.428,
+        88.985,
+        155.082,
+        230
+      ],
+      "source": {
+        "main": "1a7dbd77e59446cbb7a7d5cb",
+        "lod1": "3997bbbb109043ca3680c1a8"
+      }
+    },
+    "ba_10": {
+      "name": "Ford Falcon BA XR8",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.58900 0.66400 2.45600",
+        "$LIGHT_FORWARD -0.58900 0.66400 2.45600",
+        "$LIGHT_BLINKER 0.74404 0.68300 2.42700",
+        "$LIGHT_BLINKER -0.74404 0.68300 2.42700",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.44700",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.44700",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.43700",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.43700",
+        "$NAME_STR \"Ford Falcon BA XR8\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 230",
+        "$MOVEMENT_POWER_KW 260",
+        "$MOVEMENT_EMPTY_WEIGHT 1.797",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2003 2004",
+        "$COUNTRY_STR \"Australia\"",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 1,
+      "speed": 230,
+      "siren": false,
+      "paint": [
+        9
+      ],
+      "gears": [
+        34.428,
+        88.985,
+        155.082,
+        230
+      ],
+      "source": {
+        "main": "5b607a157f9e22928f97b5f2",
+        "lod1": "36d0df34ca20b7de260b60f5"
+      }
+    },
+    "ba_11": {
+      "name": "Ford Falcon BA XT Wagon",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.58900 0.66400 2.51050",
+        "$LIGHT_FORWARD -0.58900 0.66400 2.51050",
+        "$LIGHT_BLINKER 0.74404 0.68300 2.48150",
+        "$LIGHT_BLINKER -0.74404 0.68300 2.48150",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.50150",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.50150",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.49150",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.49150",
+        "$NAME_STR \"Ford Falcon BA XT Wagon\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 200",
+        "$MOVEMENT_POWER_KW 182",
+        "$MOVEMENT_EMPTY_WEIGHT 1.684",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2002 2005",
+        "$COUNTRY_STR \"Australia\"",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 1,
+      "speed": 200,
+      "siren": false,
+      "paint": [
+        10
+      ],
+      "gears": [
+        29.937,
+        77.378,
+        134.854,
+        200
+      ],
+      "source": {
+        "main": "4fe02d25d83b80d720820f35",
+        "lod1": "eb85488ff4b7d05f728a63ac"
+      }
+    },
+    "ba_12": {
+      "name": "Ford Falcon BA XT E-Gas Wagon",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.58900 0.66400 2.51050",
+        "$LIGHT_FORWARD -0.58900 0.66400 2.51050",
+        "$LIGHT_BLINKER 0.74404 0.68300 2.48150",
+        "$LIGHT_BLINKER -0.74404 0.68300 2.48150",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.50150",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.50150",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.49150",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.49150",
+        "$NAME_STR \"Ford Falcon BA XT E-Gas Wagon\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 180",
+        "$MOVEMENT_POWER_KW 156",
+        "$MOVEMENT_EMPTY_WEIGHT 1.880",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2002 2005",
+        "$COUNTRY_STR \"Australia\"",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 1,
+      "speed": 180,
+      "siren": false,
+      "paint": [
+        11
+      ],
+      "gears": [
+        26.943,
+        69.64,
+        121.369,
+        180
+      ],
+      "source": {
+        "main": "4fe02d25d83b80d720820f35",
+        "lod1": "eb85488ff4b7d05f728a63ac"
+      }
+    },
+    "ba_13": {
+      "name": "Ford Falcon BA Futura Wagon",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.58900 0.66400 2.51050",
+        "$LIGHT_FORWARD -0.58900 0.66400 2.51050",
+        "$LIGHT_BLINKER 0.74404 0.68300 2.48150",
+        "$LIGHT_BLINKER -0.74404 0.68300 2.48150",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.50150",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.50150",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.49150",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.49150",
+        "$NAME_STR \"Ford Falcon BA Futura Wagon\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 200",
+        "$MOVEMENT_POWER_KW 182",
+        "$MOVEMENT_EMPTY_WEIGHT 1.820",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2002 2005",
+        "$COUNTRY_STR \"Australia\"",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 1,
+      "speed": 200,
+      "siren": false,
+      "paint": [
+        12
+      ],
+      "gears": [
+        29.937,
+        77.378,
+        134.854,
+        200
+      ],
+      "source": {
+        "main": "7e6359943f99ed004d2c3321",
+        "lod1": "eb85488ff4b7d05f728a63ac"
+      }
+    },
+    "ba_14": {
+      "name": "Ford Falcon BA XL Ute",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.58900 0.66400 2.52150",
+        "$LIGHT_FORWARD -0.58900 0.66400 2.52150",
+        "$LIGHT_BLINKER 0.74404 0.68300 2.49250",
+        "$LIGHT_BLINKER -0.74404 0.68300 2.49250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.51250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.51250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.50250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.50250",
+        "$NAME_STR \"Ford Falcon BA XL Ute\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 200",
+        "$MOVEMENT_POWER_KW 182",
+        "$MOVEMENT_EMPTY_WEIGHT 1.680",
+        "$RESOURCE_CAPACITY 0.750",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$AVAILABLE 2002 2005",
+        "$COUNTRY_STR \"Australia\""
+      ],
+      "count": 1,
+      "speed": 200,
+      "siren": false,
+      "paint": [
+        13
+      ],
+      "gears": [
+        29.937,
+        77.378,
+        134.854,
+        200
+      ],
+      "source": {
+        "main": "df2e1cde68dad8d35fc39cf6",
+        "lod1": "feedba1e7f1dc0d7dd99ace5"
+      }
+    },
+    "ba_15": {
+      "name": "Ford Falcon BA XL Cab Chassis",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.58900 0.66400 2.65500",
+        "$LIGHT_FORWARD -0.58900 0.66400 2.65500",
+        "$LIGHT_BLINKER 0.74404 0.68300 2.62600",
+        "$LIGHT_BLINKER -0.74404 0.68300 2.62600",
+        "$LIGHT_BACKWARD 0.61800 0.66500 -2.62900",
+        "$LIGHT_BACKWARD -0.61800 0.66500 -2.62900",
+        "$LIGHT_BLINKER 0.71700 0.68700 -2.61900",
+        "$LIGHT_BLINKER -0.71700 0.68700 -2.61900",
+        "$NAME_STR \"Ford Falcon BA XL Cab Chassis\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 200",
+        "$MOVEMENT_POWER_KW 182",
+        "$MOVEMENT_EMPTY_WEIGHT 1.660",
+        "$RESOURCE_CAPACITY 1.070",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$AVAILABLE 2002 2005",
+        "$COUNTRY_STR \"Australia\""
+      ],
+      "count": 1,
+      "speed": 200,
+      "siren": false,
+      "paint": [
+        14
+      ],
+      "gears": [
+        29.937,
+        77.378,
+        134.854,
+        200
+      ],
+      "source": {
+        "main": "2c84ebd175be0fb48c3f2a5e",
+        "lod1": "faecffbe46aa9a7f9629ccf1"
+      }
+    },
+    "ba_16": {
+      "name": "Ford Falcon BA XLS Ute",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.58900 0.66400 2.52150",
+        "$LIGHT_FORWARD -0.58900 0.66400 2.52150",
+        "$LIGHT_BLINKER 0.74404 0.68300 2.49250",
+        "$LIGHT_BLINKER -0.74404 0.68300 2.49250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.51250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.51250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.50250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.50250",
+        "$NAME_STR \"Ford Falcon BA XLS Ute\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 200",
+        "$MOVEMENT_POWER_KW 182",
+        "$MOVEMENT_EMPTY_WEIGHT 1.685",
+        "$RESOURCE_CAPACITY 0.610",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$AVAILABLE 2002 2005",
+        "$COUNTRY_STR \"Australia\""
+      ],
+      "count": 1,
+      "speed": 200,
+      "siren": false,
+      "paint": [
+        15
+      ],
+      "gears": [
+        29.937,
+        77.378,
+        134.854,
+        200
+      ],
+      "source": {
+        "main": "df2e1cde68dad8d35fc39cf6",
+        "lod1": "feedba1e7f1dc0d7dd99ace5"
+      }
+    },
+    "ba_17": {
+      "name": "Ford Falcon BA RTV Cab Chassis",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.58900 0.66400 2.65500",
+        "$LIGHT_FORWARD -0.58900 0.66400 2.65500",
+        "$LIGHT_BLINKER 0.74404 0.68300 2.62600",
+        "$LIGHT_BLINKER -0.74404 0.68300 2.62600",
+        "$LIGHT_BACKWARD 0.61800 0.66500 -2.62900",
+        "$LIGHT_BACKWARD -0.61800 0.66500 -2.62900",
+        "$LIGHT_BLINKER 0.71700 0.68700 -2.61900",
+        "$LIGHT_BLINKER -0.71700 0.68700 -2.61900",
+        "$NAME_STR \"Ford Falcon BA RTV Cab Chassis\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 200",
+        "$MOVEMENT_POWER_KW 182",
+        "$MOVEMENT_EMPTY_WEIGHT 1.690",
+        "$RESOURCE_CAPACITY 1.040",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$AVAILABLE 2003 2005",
+        "$COUNTRY_STR \"Australia\""
+      ],
+      "count": 1,
+      "speed": 200,
+      "siren": false,
+      "paint": [
+        16
+      ],
+      "gears": [
+        29.937,
+        77.378,
+        134.854,
+        200
+      ],
+      "source": {
+        "main": "c0b60e41b6f9fb079112aff2",
+        "lod1": "0be182d3cca27eb1e9226cda"
+      }
+    },
+    "ba_18": {
+      "name": "Ford Falcon BA XR6 Ute",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.58900 0.66400 2.52150",
+        "$LIGHT_FORWARD -0.58900 0.66400 2.52150",
+        "$LIGHT_BLINKER 0.74404 0.68300 2.49250",
+        "$LIGHT_BLINKER -0.74404 0.68300 2.49250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.51250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.51250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.50250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.50250",
+        "$NAME_STR \"Ford Falcon BA XR6 Ute\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 200",
+        "$MOVEMENT_POWER_KW 182",
+        "$MOVEMENT_EMPTY_WEIGHT 1.730",
+        "$RESOURCE_CAPACITY 0.565",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$AVAILABLE 2002 2005",
+        "$COUNTRY_STR \"Australia\""
+      ],
+      "count": 1,
+      "speed": 200,
+      "siren": false,
+      "paint": [
+        17
+      ],
+      "gears": [
+        29.937,
+        77.378,
+        134.854,
+        200
+      ],
+      "source": {
+        "main": "2de5fdf2bd62c21d0b8cf585",
+        "lod1": "678de0b3af66e8cce3ba6eda"
+      }
+    },
+    "ba_19": {
+      "name": "Ford Falcon BA XR6 Turbo Ute",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.58900 0.66400 2.52150",
+        "$LIGHT_FORWARD -0.58900 0.66400 2.52150",
+        "$LIGHT_BLINKER 0.74404 0.68300 2.49250",
+        "$LIGHT_BLINKER -0.74404 0.68300 2.49250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.51250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.51250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.50250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.50250",
+        "$NAME_STR \"Ford Falcon BA XR6 Turbo Ute\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 230",
+        "$MOVEMENT_POWER_KW 240",
+        "$MOVEMENT_EMPTY_WEIGHT 1.785",
+        "$RESOURCE_CAPACITY 0.510",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$AVAILABLE 2002 2005",
+        "$COUNTRY_STR \"Australia\""
+      ],
+      "count": 1,
+      "speed": 230,
+      "siren": false,
+      "paint": [
+        18
+      ],
+      "gears": [
+        34.428,
+        88.985,
+        155.082,
+        230
+      ],
+      "source": {
+        "main": "2de5fdf2bd62c21d0b8cf585",
+        "lod1": "678de0b3af66e8cce3ba6eda"
+      }
+    },
+    "ba_20": {
+      "name": "Ford Falcon BA XR8 Ute",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.58900 0.66400 2.52150",
+        "$LIGHT_FORWARD -0.58900 0.66400 2.52150",
+        "$LIGHT_BLINKER 0.74404 0.68300 2.49250",
+        "$LIGHT_BLINKER -0.74404 0.68300 2.49250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.51250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.51250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.50250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.50250",
+        "$NAME_STR \"Ford Falcon BA XR8 Ute\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 230",
+        "$MOVEMENT_POWER_KW 260",
+        "$MOVEMENT_EMPTY_WEIGHT 1.835",
+        "$RESOURCE_CAPACITY 0.460",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$AVAILABLE 2003 2005",
+        "$COUNTRY_STR \"Australia\""
+      ],
+      "count": 1,
+      "speed": 230,
+      "siren": false,
+      "paint": [
+        19
+      ],
+      "gears": [
+        34.428,
+        88.985,
+        155.082,
+        230
+      ],
+      "source": {
+        "main": "140fe2f566915abbbf87eed0",
+        "lod1": "febad30bd19de9c5ff660dbc"
+      }
+    },
+    "ba_21": {
+      "name": "Ford BA Fairlane Ghia",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.58900 0.66400 2.56050",
+        "$LIGHT_FORWARD -0.58900 0.66400 2.56050",
+        "$LIGHT_BLINKER 0.74404 0.68300 2.53150",
+        "$LIGHT_BLINKER -0.74404 0.68300 2.53150",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.55150",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.55150",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.54150",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.54150",
+        "$NAME_STR \"Ford BA Fairlane Ghia\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 200",
+        "$MOVEMENT_POWER_KW 182",
+        "$MOVEMENT_EMPTY_WEIGHT 1.770",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2003 2005",
+        "$COUNTRY_STR \"Australia\"",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 1,
+      "speed": 200,
+      "siren": false,
+      "paint": [
+        20
+      ],
+      "gears": [
+        29.937,
+        77.378,
+        134.854,
+        200
+      ],
+      "source": {
+        "main": "3811d485c7c0d3a6ca7d72e9",
+        "lod1": "1279f9197eac949ce676c8b8"
+      }
+    },
+    "ba_22": {
+      "name": "Ford BA Fairlane G220",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.58900 0.66400 2.56050",
+        "$LIGHT_FORWARD -0.58900 0.66400 2.56050",
+        "$LIGHT_BLINKER 0.74404 0.68300 2.53150",
+        "$LIGHT_BLINKER -0.74404 0.68300 2.53150",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.55150",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.55150",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.54150",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.54150",
+        "$NAME_STR \"Ford BA Fairlane G220\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 210",
+        "$MOVEMENT_POWER_KW 220",
+        "$MOVEMENT_EMPTY_WEIGHT 1.835",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2003 2005",
+        "$COUNTRY_STR \"Australia\"",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 1,
+      "speed": 210,
+      "siren": false,
+      "paint": [
+        21
+      ],
+      "gears": [
+        31.434,
+        81.247,
+        141.597,
+        210
+      ],
+      "source": {
+        "main": "3811d485c7c0d3a6ca7d72e9",
+        "lod1": "1279f9197eac949ce676c8b8"
+      }
+    },
+    "ba_23": {
+      "name": "Ford BA LTD",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.58900 0.66400 2.56050",
+        "$LIGHT_FORWARD -0.58900 0.66400 2.56050",
+        "$LIGHT_BLINKER 0.74404 0.68300 2.53150",
+        "$LIGHT_BLINKER -0.74404 0.68300 2.53150",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.55150",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.55150",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.54150",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.54150",
+        "$NAME_STR \"Ford BA LTD\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 210",
+        "$MOVEMENT_POWER_KW 220",
+        "$MOVEMENT_EMPTY_WEIGHT 1.865",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2003 2005",
+        "$COUNTRY_STR \"Australia\"",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 1,
+      "speed": 210,
+      "siren": false,
+      "paint": [
+        22
+      ],
+      "gears": [
+        31.434,
+        81.247,
+        141.597,
+        210
+      ],
+      "source": {
+        "main": "f16ebac975d4cbbb8482d0a0",
+        "lod1": "1279f9197eac949ce676c8b8"
+      }
+    },
+    "ba_24": {
+      "name": "FPV BA GT",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.58900 0.66400 2.45600",
+        "$LIGHT_FORWARD -0.58900 0.66400 2.45600",
+        "$LIGHT_BLINKER 0.74404 0.68300 2.42700",
+        "$LIGHT_BLINKER -0.74404 0.68300 2.42700",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.44700",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.44700",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.43700",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.43700",
+        "$NAME_STR \"FPV BA GT\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 290",
+        "$MOVEMENT_EMPTY_WEIGHT 1.850",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2003 2005",
+        "$COUNTRY_STR \"Australia\"",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 1,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        23
+      ],
+      "gears": [
+        37.421,
+        96.723,
+        168.568,
+        250
+      ],
+      "source": {
+        "main": "5110bd1e7274eacf8e55acc8",
+        "lod1": "2bd06322de46ac79847c857d"
+      }
+    },
+    "ba_25": {
+      "name": "FPV BA GT-P",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.58900 0.66400 2.45600",
+        "$LIGHT_FORWARD -0.58900 0.66400 2.45600",
+        "$LIGHT_BLINKER 0.74404 0.68300 2.42700",
+        "$LIGHT_BLINKER -0.74404 0.68300 2.42700",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.44700",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.44700",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.43700",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.43700",
+        "$NAME_STR \"FPV BA GT-P\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 290",
+        "$MOVEMENT_EMPTY_WEIGHT 1.870",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2003 2005",
+        "$COUNTRY_STR \"Australia\"",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 1,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        24
+      ],
+      "gears": [
+        37.421,
+        96.723,
+        168.568,
+        250
+      ],
+      "source": {
+        "main": "f2ba7938818132ba79352762",
+        "lod1": "2bd06322de46ac79847c857d"
+      }
+    },
+    "ba_26": {
+      "name": "FPV BA Pursuit Ute",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.58900 0.66400 2.52150",
+        "$LIGHT_FORWARD -0.58900 0.66400 2.52150",
+        "$LIGHT_BLINKER 0.74404 0.68300 2.49250",
+        "$LIGHT_BLINKER -0.74404 0.68300 2.49250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.51250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.51250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.50250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.50250",
+        "$NAME_STR \"FPV BA Pursuit Ute\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 290",
+        "$MOVEMENT_EMPTY_WEIGHT 1.820",
+        "$RESOURCE_CAPACITY 0.65",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$AVAILABLE 2003 2005",
+        "$COUNTRY_STR \"Australia\""
+      ],
+      "count": 1,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        25
+      ],
+      "gears": [
+        37.421,
+        96.723,
+        168.568,
+        250
+      ],
+      "source": {
+        "main": "ff787a6e501c6c9547211520",
+        "lod1": "8784a9a564889574c514bd4b"
+      }
+    },
+    "ba_27": {
+      "name": "FPV BA Super Pursuit Ute",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.58900 0.66400 2.52150",
+        "$LIGHT_FORWARD -0.58900 0.66400 2.52150",
+        "$LIGHT_BLINKER 0.74404 0.68300 2.49250",
+        "$LIGHT_BLINKER -0.74404 0.68300 2.49250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.51250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.51250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.50250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.50250",
+        "$NAME_STR \"FPV BA Super Pursuit Ute\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 290",
+        "$MOVEMENT_EMPTY_WEIGHT 1.840",
+        "$RESOURCE_CAPACITY 0.65",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$AVAILABLE 2004 2005",
+        "$COUNTRY_STR \"Australia\""
+      ],
+      "count": 1,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        26
+      ],
+      "gears": [
+        37.421,
+        96.723,
+        168.568,
+        250
+      ],
+      "source": {
+        "main": "ff787a6e501c6c9547211520",
+        "lod1": "8784a9a564889574c514bd4b"
+      }
+    },
+    "ba_28": {
+      "name": "FPV BA F6 Typhoon",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.58900 0.66400 2.45600",
+        "$LIGHT_FORWARD -0.58900 0.66400 2.45600",
+        "$LIGHT_BLINKER 0.74404 0.68300 2.42700",
+        "$LIGHT_BLINKER -0.74404 0.68300 2.42700",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.44700",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.44700",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.43700",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.43700",
+        "$NAME_STR \"FPV BA F6 Typhoon\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 270",
+        "$MOVEMENT_EMPTY_WEIGHT 1.790",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2004 2005",
+        "$COUNTRY_STR \"Australia\"",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 1,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        27
+      ],
+      "gears": [
+        37.421,
+        96.723,
+        168.568,
+        250
+      ],
+      "source": {
+        "main": "46e37e7fae170dac62ed2b38",
+        "lod1": "01da96160d52ccd7a66bb68c"
+      }
+    },
+    "ba_29": {
+      "name": "FPV BA F6 Tornado Ute",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.58900 0.66400 2.52150",
+        "$LIGHT_FORWARD -0.58900 0.66400 2.52150",
+        "$LIGHT_BLINKER 0.74404 0.68300 2.49250",
+        "$LIGHT_BLINKER -0.74404 0.68300 2.49250",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.51250",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.51250",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.50250",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.50250",
+        "$NAME_STR \"FPV BA F6 Tornado Ute\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 270",
+        "$MOVEMENT_EMPTY_WEIGHT 1.790",
+        "$RESOURCE_CAPACITY 0.65",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$AVAILABLE 2005 2005",
+        "$COUNTRY_STR \"Australia\""
+      ],
+      "count": 1,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        28
+      ],
+      "gears": [
+        37.421,
+        96.723,
+        168.568,
+        250
+      ],
+      "source": {
+        "main": "00ffd42e1c45bdd9c5f1780a",
+        "lod1": "c1b2d41cd0b389618f00b21f"
+      }
+    },
+    "ba_30": {
+      "name": "Ford Falcon BA Mk II XT",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.58900 0.66400 2.44200",
+        "$LIGHT_FORWARD -0.58900 0.66400 2.44200",
+        "$LIGHT_BLINKER 0.74404 0.68300 2.41300",
+        "$LIGHT_BLINKER -0.74404 0.68300 2.41300",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.43300",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.43300",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.42300",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.42300",
+        "$NAME_STR \"Ford Falcon BA Mk II XT\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 200",
+        "$MOVEMENT_POWER_KW 182",
+        "$MOVEMENT_EMPTY_WEIGHT 1.694",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2004 2005",
+        "$COUNTRY_STR \"Australia\"",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 1,
+      "speed": 200,
+      "siren": false,
+      "paint": [
+        29
+      ],
+      "gears": [
+        29.937,
+        77.378,
+        134.854,
+        200
+      ],
+      "source": {
+        "main": "ab20f523e62f5a6db987aa08",
+        "lod1": "b0a14216f4c8ff61ee2dd83c"
+      }
+    },
+    "ba_31": {
+      "name": "Ford Falcon BA Mk II XR6 Turbo",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.58900 0.66400 2.45600",
+        "$LIGHT_FORWARD -0.58900 0.66400 2.45600",
+        "$LIGHT_BLINKER 0.74404 0.68300 2.42700",
+        "$LIGHT_BLINKER -0.74404 0.68300 2.42700",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.44700",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.44700",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.43700",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.43700",
+        "$NAME_STR \"Ford Falcon BA Mk II XR6 Turbo\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 230",
+        "$MOVEMENT_POWER_KW 240",
+        "$MOVEMENT_EMPTY_WEIGHT 1.751",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2004 2005",
+        "$COUNTRY_STR \"Australia\"",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 1,
+      "speed": 230,
+      "siren": false,
+      "paint": [
+        30
+      ],
+      "gears": [
+        34.428,
+        88.985,
+        155.082,
+        230
+      ],
+      "source": {
+        "main": "1a7dbd77e59446cbb7a7d5cb",
+        "lod1": "3997bbbb109043ca3680c1a8"
+      }
+    },
+    "ba_32": {
+      "name": "Ford Falcon BA Mk II XR8",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.58900 0.66400 2.45600",
+        "$LIGHT_FORWARD -0.58900 0.66400 2.45600",
+        "$LIGHT_BLINKER 0.74404 0.68300 2.42700",
+        "$LIGHT_BLINKER -0.74404 0.68300 2.42700",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.44700",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.44700",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.43700",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.43700",
+        "$NAME_STR \"Ford Falcon BA Mk II XR8\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 230",
+        "$MOVEMENT_POWER_KW 260",
+        "$MOVEMENT_EMPTY_WEIGHT 1.797",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2004 2005",
+        "$COUNTRY_STR \"Australia\"",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 1,
+      "speed": 230,
+      "siren": false,
+      "paint": [
+        31
+      ],
+      "gears": [
+        34.428,
+        88.985,
+        155.082,
+        230
+      ],
+      "source": {
+        "main": "5b607a157f9e22928f97b5f2",
+        "lod1": "36d0df34ca20b7de260b60f5"
+      }
+    }
+  },
+  "paints": {
+    "0": {
+      "rgb": "5c7898",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "1": {
+      "rgb": "e7e8e1",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "2": {
+      "rgb": "424853",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "3": {
+      "rgb": "929983",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "4": {
+      "rgb": "d4d7dd",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "5": {
+      "rgb": "394359",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "6": {
+      "rgb": "76182c",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "7": {
+      "rgb": "2266aa",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "8": {
+      "rgb": "db4725",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "9": {
+      "rgb": "497d20",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "10": {
+      "rgb": "c4c6be",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "11": {
+      "rgb": "e2ded3",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "12": {
+      "rgb": "4a5368",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "13": {
+      "rgb": "d0d9df",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "14": {
+      "rgb": "eeeeeb",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "15": {
+      "rgb": "5e7896",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "16": {
+      "rgb": "556343",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "17": {
+      "rgb": "3175b2",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "18": {
+      "rgb": "fd8926",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "19": {
+      "rgb": "cd2821",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "20": {
+      "rgb": "c7cdd8",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "21": {
+      "rgb": "364559",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "22": {
+      "rgb": "222435",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "23": {
+      "rgb": "ff7725",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "24": {
+      "rgb": "2467ac",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "25": {
+      "rgb": "ecb421",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "26": {
+      "rgb": "bf1c1b",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "27": {
+      "rgb": "305e8f",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "28": {
+      "rgb": "1a5c9a",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "29": {
+      "rgb": "b4b9c1",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "30": {
+      "rgb": "8a2238",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "31": {
+      "rgb": "434850",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    }
+  }
+}
