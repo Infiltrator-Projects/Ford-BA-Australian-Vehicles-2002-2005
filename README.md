@@ -4,6 +4,14 @@
 
 ![Ford BA & FPV / Australia 2002–05](previewimage.png)
 
+## History
+
+Ford Australia launched the BA Falcon in October 2002. Beneath the new bodywork was a major revision of the Australian straight-six. The 4.0-litre **Barra** gained twin overhead camshafts, four valves per cylinder and variable cam timing. In the XR6 Turbo it produced 240 kW, giving Ford’s own V8 sports models serious competition.
+
+The sedan received Ford’s Control Blade independent rear suspension. The wagons and utes kept a live rear axle suited to carrying loads. Ford took that idea further with the RTV ute, combining extra ground clearance and a locking rear differential with rear-wheel drive for work on rough country roads.
+
+In 2003 the long-wheelbase Fairlane and LTD brought BA engineering to Ford’s luxury range. Ford Performance Vehicles revived the GT badge with the 290 kW Boss V8, also offered in the GT-P. The BA Mk II arrived in 2004, the year FPV added the turbocharged six-cylinder F6 Typhoon to its line-up.
+
 ## Installation
 
 1. [Download 900002002.zip](https://github.com/Infiltrator-Projects/Ford-BA-Australian-Vehicles-2002-2005/raw/refs/heads/main/production/900002002.zip).
