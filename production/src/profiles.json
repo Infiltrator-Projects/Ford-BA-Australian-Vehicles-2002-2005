@@ -1,0 +1,120 @@
+{
+  "kind": "car",
+  "map": {
+    "ba_01": "ford",
+    "ba_02": "ford",
+    "ba_03": "ford",
+    "ba_04": "ford",
+    "ba_05": "ford",
+    "ba_06": "ford",
+    "ba_07": "ford",
+    "ba_08": "ford",
+    "ba_09": "ford",
+    "ba_10": "ford",
+    "ba_11": "wagon",
+    "ba_12": "wagon",
+    "ba_13": "wagon",
+    "ba_14": "ute",
+    "ba_15": "ute",
+    "ba_16": "ute",
+    "ba_17": "ute",
+    "ba_18": "ute",
+    "ba_19": "ute",
+    "ba_20": "ute",
+    "ba_21": "ford",
+    "ba_22": "ford",
+    "ba_23": "ford",
+    "ba_24": "ford",
+    "ba_25": "ford",
+    "ba_26": "ute",
+    "ba_27": "ute",
+    "ba_28": "ford",
+    "ba_29": "ute",
+    "ba_30": "ford",
+    "ba_31": "ford",
+    "ba_32": "ford"
+  },
+  "profiles": {
+    "ford": {
+      "side": [
+        84,
+        76,
+        44,
+        68,
+        52,
+        59,
+        87,
+        52,
+        106,
+        41,
+        118,
+        40,
+        144,
+        40,
+        156,
+        43,
+        170,
+        49,
+        185,
+        51,
+        190,
+        66
+      ],
+      "references": [
+        "https://www.spotonmotors.com.au/view/2005-Ford-Falcon/31027225"
+      ]
+    },
+    "ute": {
+      "side": [
+        80,
+        74,
+        45,
+        67,
+        50,
+        59,
+        85,
+        51,
+        106,
+        39,
+        123,
+        38,
+        130,
+        51,
+        186,
+        50,
+        190,
+        65
+      ],
+      "references": [
+        "https://tristramvolkswagen.co.nz/stock/details/3728591/2004-ford-falcon-used"
+      ]
+    },
+    "wagon": {
+      "side": [
+        62,
+        56,
+        48,
+        50,
+        54,
+        39,
+        87,
+        33,
+        108,
+        23,
+        121,
+        20,
+        174,
+        20,
+        182,
+        25,
+        187,
+        35,
+        188,
+        53
+      ],
+      "references": [
+        "https://www.justauto.com.au/new-and-used-cars-for-sale/2003-ford-falcon-ba-xt-sports-automatic-wagon/JAFD5209982"
+      ]
+    }
+  }
+}
